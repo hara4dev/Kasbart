@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kasb'art — Tangier</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">Kasb'art</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#juices">Juices</a></li>
+      <li><a href="#music">Music</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-media">
+      <img src="img/rooftop-in-blue-hour.jpg" alt="Kasb'art rooftop at blue hour" class="hero-img active" id="hero-img-1" />
+      <img src="img/rooftop-in-blue-hour-2.jpg" alt="Kasb'art rooftop view" class="hero-img" id="hero-img-2" />
+      <img src="img/View-outside-the-rooftop.jpg" alt="View from Kasb'art rooftop" class="hero-img" id="hero-img-3" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Medina de Tanger</p>
+      <h1 class="hero-title">Kasb'art</h1>
+      <p class="hero-tagline">Juice · Food · Music</p>
+      <p class="hero-sub"> عصير — طعام — موسيقى</p>
+      <a href="#menu" class="btn-primary">Explore the menu</a>
+    </div>
+    <div class="hero-scroll">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container about-grid">
+      <div class="about-img-wrap">
+        <img src="img/gnawa-animation.jpg" alt="Kasb'art bar" />
+        <div class="about-badge">
+          <span>Since</span>
+          <strong>2015</strong>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="label">Our story</p>
+        <h2>A hidden terrace<br />in the heart of the Kasbah</h2>
+        <p>Tucked inside the ancient walls of Tangier's medina, Kasb'art is a place that feels like a secret — until you're there and you never want to leave.</p>
+        <p>We serve fresh Moroccan juices in our signature portions — <strong>25 cl, 50 cl or 1 litre</strong> — alongside traditional tagines, couscous and Mediterranean bites, all with a panoramic view of the old port and the strait.</p>
+        <p>On summer nights, the rooftop comes alive with the spiritual rhythms of <em>Gnawa</em> musicians, blending centuries of Moroccan heritage with the warm breeze off the Mediterranean.</p>
+        <div class="about-tags">
+          <span>Moroccan Cuisine</span>
+          <span>Fresh Juices</span>
+          <span>Rooftop Terrace</span>
+          <span>Live Music</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu">
+    <div class="section-header">
+      <p class="label">What we serve</p>
+      <h2>Our Menu</h2>
+    </div>
+
+    <div class="menu-tabs">
+      <button class="tab active" data-tab="food">Food</button>
+      <button class="tab" data-tab="juices">Juices</button>
+    </div>
+
+    <!-- FOOD TAB -->
+    <div class="tab-content active" id="tab-food">
+      <div class="container menu-grid">
+
+        <div class="menu-category">
+          <h3 class="category-label">Tagines</h3>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div class="item-info">
+                <h4>Fish Tagine</h4>
+                <p>Market-fresh fish slow-cooked with chermoula, preserved lemon & olives</p>
+              </div>
+              <span class="item-price">85 MAD</span>
+            </div>
+            <div class="menu-item">
+              <div class="item-info">
+                <h4>Beef Tagine</h4>
+                <p>Tender beef with seasonal vegetables, ras el hanout & cinnamon</p>
+              </div>
+              <span class="item-price">75 MAD</span>
+            </div>
+            <div class="menu-item">
+              <div class="item-info">
+                <h4>Kefta Tagine</h4>
+                <p>Spiced ground beef meatballs in a rich tomato & egg sauce</p>
+              </div>
+              <span class="item-price">70 MAD</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-category">
+          <h3 class="category-label">Classics</h3>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div class="item-info">
+                <h4>Couscous</h4>
+                <p>Friday's couscous — steamed semolina with seven vegetables & broth</p>
+              </div>
+              <span class="item-price">65 MAD</span>
+            </div>
+            <div class="menu-item">
+              <div class="item-info">
+                <h4>Zaalouk</h4>
+                <p>Smoky roasted aubergine & tomato dip, served with fresh bread</p>
+              </div>
+              <span class="item-price">35 MAD</span>
+            </div>
+            <div class="menu-item">
+              <div class="item-info">
+                <h4>Taktouka</h4>
+                <p>Slow-cooked roasted peppers & tomatoes with olive oil & cumin</p>
+              </div>
+              <span class="item-price">35 MAD</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-category">
+          <h3 class="category-label">Light Bites</h3>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div class="item-info">
+                <h4>Salmon Bagel</h4>
+                <p>Smoked salmon, avocado, cream cheese, arugula & chives</p>
+              </div>
+              <span class="item-price">60 MAD</span>
+            </div>
+            <div class="menu-item">
+              <div class="item-info">
+                <h4>Msemen</h4>
+                <p>Flaky Moroccan flatbread served with honey & amlou</p>
+              </div>
+              <span class="item-price">25 MAD</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- JUICES TAB -->
+    <div class="tab-content" id="tab-juices">
+      <div class="container">
+        <div class="juice-concept">
+          <div class="juice-concept-inner">
+            <p class="label">Our concept</p>
+            <h3>Juices sold by the bottle</h3>
+            <p>Forget the glass — we sell our fresh-pressed juices as you'd buy a fine wine: by the portion.</p>
+            <div class="portion-sizes">
+              <div class="portion">
+                <div class="portion-icon size-sm"></div>
+                <strong>25 cl</strong>
+                <span>Solo</span>
+              </div>
+              <div class="portion">
+                <div class="portion-icon size-md"></div>
+                <strong>50 cl</strong>
+                <span>Share</span>
+              </div>
+              <div class="portion">
+                <div class="portion-icon size-lg"></div>
+                <strong>1 L</strong>
+                <span>Feast</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="juice-grid">
+          <div class="juice-card" style="--c: #f97316">
+            <div class="juice-dot"></div>
+            <h4>Orange Pressée</h4>
+            <p>Pure Moroccan oranges, pressed to order</p>
+            <div class="juice-prices">
+              <span>25cl — 20 MAD</span>
+              <span>50cl — 35 MAD</span>
+              <span>1L — 60 MAD</span>
+            </div>
+          </div>
+          <div class="juice-card" style="--c: #f59e0b">
+            <div class="juice-dot"></div>
+            <h4>Carrot & Ginger</h4>
+            <p>Sun-ripened carrots blended with fresh ginger</p>
+            <div class="juice-prices">
+              <span>25cl — 20 MAD</span>
+              <span>50cl — 35 MAD</span>
+              <span>1L — 60 MAD</span>
+            </div>
+          </div>
+          <div class="juice-card" style="--c: #22c55e">
+            <div class="juice-dot"></div>
+            <h4>Avocado</h4>
+            <p>Creamy avocado with milk, honey & a hint of orange blossom</p>
+            <div class="juice-prices">
+              <span>25cl — 25 MAD</span>
+              <span>50cl — 45 MAD</span>
+              <span>1L — 80 MAD</span>
+            </div>
+          </div>
+          <div class="juice-card" style="--c: #ec4899">
+            <div class="juice-dot"></div>
+            <h4>Strawberry</h4>
+            <p>Fresh Moroccan strawberries — seasonal & unfiltered</p>
+            <div class="juice-prices">
+              <span>25cl — 22 MAD</span>
+              <span>50cl — 40 MAD</span>
+              <span>1L — 70 MAD</span>
+            </div>
+          </div>
+          <div class="juice-card" style="--c: #eab308">
+            <div class="juice-dot"></div>
+            <h4>Mango</h4>
+            <p>Tropical mango with lime — thick, rich, satisfying</p>
+            <div class="juice-prices">
+              <span>25cl — 25 MAD</span>
+              <span>50cl — 45 MAD</span>
+              <span>1L — 80 MAD</span>
+            </div>
+          </div>
+          <div class="juice-card" style="--c: #84cc16">
+            <div class="juice-dot"></div>
+            <h4>Mint Lemonade</h4>
+            <p>Squeezed lemon, fresh mint & a touch of rose water</p>
+            <div class="juice-prices">
+              <span>25cl — 18 MAD</span>
+              <span>50cl — 32 MAD</span>
+              <span>1L — 55 MAD</span>
+            </div>
+          </div>
+          <div class="juice-card" style="--c: #8b5cf6">
+            <div class="juice-dot"></div>
+            <h4>Mixed Fruits</h4>
+            <p>Chef's daily blend — whatever's freshest at the souk</p>
+            <div class="juice-prices">
+              <span>25cl — 22 MAD</span>
+              <span>50cl — 40 MAD</span>
+              <span>1L — 70 MAD</span>
+            </div>
+          </div>
+          <div class="juice-card" style="--c: #06b6d4">
+            <div class="juice-dot"></div>
+            <h4>Pomegranate</h4>
+            <p>Ruby-red Moroccan pomegranate — antioxidant-rich & tart</p>
+            <div class="juice-prices">
+              <span>25cl — 25 MAD</span>
+              <span>50cl — 45 MAD</span>
+              <span>1L — 80 MAD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JUICES ANCHOR (for nav) -->
+  <div id="juices"></div>
+
+  <!-- MUSIC / GNAWA -->
+  <section id="music">
+    <div class="music-bg">
+      <img src="img/gnawa-animation.jpg" alt="Gnawa music at Kasb'art" />
+      <div class="music-overlay"></div>
+    </div>
+    <div class="container music-content">
+      <p class="label light">Summer nights</p>
+      <h2>Gnawa Live</h2>
+      <p class="music-body">
+        When the sun sets over the Strait of Gibraltar, the rooftop transforms.<br />
+        Gnawa musicians fill the air with centuries of Moroccan spiritual music —<br />
+        the qraqeb rattle, the guembri hums, and the night becomes something else entirely.
+      </p>
+      <div class="music-details">
+        <div class="music-detail">
+          <span class="detail-icon">◎</span>
+          <span>Every Friday & Saturday night</span>
+        </div>
+        <div class="music-detail">
+          <span class="detail-icon">◎</span>
+          <span>June through September</span>
+        </div>
+        <div class="music-detail">
+          <span class="detail-icon">◎</span>
+          <span>Open air rooftop terrace</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY STRIP -->
+  <section id="gallery">
+    <div class="gallery-strip">
+      <div class="gallery-item">
+        <img src="img/bar.jpg" alt="Kasb'art bar" />
+      </div>
+      <div class="gallery-item">
+        <img src="img/rooftop-in-blue-hour.jpg" alt="Blue hour rooftop" />
+      </div>
+      <div class="gallery-item">
+        <img src="img/View-outside-the-rooftop.jpg" alt="View from rooftop" />
+      </div>
+      <div class="gallery-item">
+        <img src="img/rooftop-in-blue-hour-2.jpg" alt="Rooftop at dusk" />
+      </div>
+      <div class="gallery-item">
+        <img src="img/gnawa-animation.jpg" alt="Gnawa musicians" />
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <p class="label">Find us</p>
+        <h2>Come as you are</h2>
+        <p class="contact-intro">We're tucked inside the Kasbah medina — follow the signs, trust the winding streets, and you'll find us.</p>
+
+        <div class="contact-items">
+          <div class="contact-item">
+            <span class="c-label">Address</span>
+            <span>12 Bis Rue de la Kasbah<br />Médina, Tanger, Maroc</span>
+          </div>
+          <div class="contact-item">
+            <span class="c-label">Hours</span>
+            <span>Sun–Sat &nbsp;11h–15h &amp; 19h–22h<br /><em>Closed Mondays</em></span>
+          </div>
+          <div class="contact-item">
+            <span class="c-label">Phone</span>
+            <span>+212 661 882 408</span>
+          </div>
+          <div class="contact-item">
+            <span class="c-label">Instagram</span>
+            <a href="https://www.instagram.com/kasbarttangier/" target="_blank" rel="noopener">@kasbarttangier</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <h3>Send us a message</h3>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="reservation">Reservation</option>
+              <option value="event">Private event</option>
+              <option value="info">General info</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us what's on your mind…" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Send message</button>
+          <p class="form-note" id="formNote" style="display:none">Message sent — we'll be in touch shortly.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <p class="footer-logo">Kasb'art</p>
+      <p class="footer-sub">Médina de Tanger &nbsp;·&nbsp; Maroc</p>
+      <p class="footer-copy">© 2026 Kasb'art. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
